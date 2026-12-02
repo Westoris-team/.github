@@ -2,11 +2,11 @@
 
 # ✦ Westoris Team ✦
 
-**Команда разработки проекта [Westoris](https://westoris.ru/)**
+**Команда разработки проекта [Westoris](https://westoris.net/)**
 
-*The development team behind [Westoris](https://westoris.ru/)*
+*The development team behind [Westoris](https://westoris.net/)*
 
-[![Website](https://img.shields.io/badge/westoris.ru-0F172A?style=for-the-badge&logo=globe&logoColor=white)](https://westoris.ru/)
+[![Website](https://img.shields.io/badge/westoris.ru-0F172A?style=for-the-badge&logo=globe&logoColor=white)](https://westoris.net/)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-2E7D32?style=for-the-badge)
 ![Loader](https://img.shields.io/badge/Fabric-Loader-DBD0B4?style=for-the-badge)
 
@@ -28,6 +28,6 @@
 
 <div align="center">
 
-🌐 **Официальный сайт:** [westoris.ru](https://westoris.ru/)
+🌐 **Официальный сайт:** [westoris.net](https://westoris.net/)
 
 </div>
