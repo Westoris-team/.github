@@ -6,7 +6,7 @@
 
 *The development team behind [Westoris](https://westoris.net/)*
 
-[![Website](https://img.shields.io/badge/westoris.ru-0F172A?style=for-the-badge&logo=globe&logoColor=white)](https://westoris.net/)
+[![Website](https://img.shields.io/badge/westoris.net-0F172A?style=for-the-badge&logo=globe&logoColor=white)](https://westoris.net/)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-2E7D32?style=for-the-badge)
 ![Loader](https://img.shields.io/badge/Fabric-Loader-DBD0B4?style=for-the-badge)
 
